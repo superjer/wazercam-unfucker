@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "WazerCam Unfucker",
+  "version": "1.0.0",
+  "description": "Sets sane defaults and fixes annoyances in WazerCam (WAM)",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://wam.wazer.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ],
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

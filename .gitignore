@@ -1,0 +1,6 @@
+.DS_Store
+*.crx
+*.pem
+*.zip
+_metadata/
+example-dom.html
