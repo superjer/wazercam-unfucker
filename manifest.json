@@ -1,17 +1,27 @@
 {
   "manifest_version": 3,
   "name": "WazerCam Unfucker",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Sets sane defaults and fixes annoyances in WazerCam (WAM)",
-  "permissions": [],
+  "permissions": ["storage"],
   "content_scripts": [
     {
       "matches": ["https://wam.wazer.com/*"],
-      "js": ["content.js"],
+      "js": ["bridge.js"],
       "run_at": "document_idle",
+      "world": "ISOLATED"
+    },
+    {
+      "matches": ["https://wam.wazer.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
       "world": "MAIN"
     }
   ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
   "icons": {
     "48": "icon48.png",
     "128": "icon128.png"

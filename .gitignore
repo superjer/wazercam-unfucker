@@ -4,3 +4,8 @@
 *.zip
 _metadata/
 example-dom.html
+node_modules/
+package.json
+package-lock.json
+probe.mjs
+wazer-source/
